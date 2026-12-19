@@ -1,8 +1,8 @@
 #include<stdio.h>
 int main(){
-    int y = 10;
-    int s = 20;
-    int c = y+s;
+    int a = 10;
+    int b = 20;
+    int c = a-b;
     
     printf("%d",c);
     
