@@ -1,2 +1,2 @@
 # c-program
-addition of 2 numbers
+subtraction of 2 numbers
